@@ -42,6 +42,7 @@
   "url": "https://bensylent.github.io/",
   "image": "https://bensylent.github.io/shots/benson.webp",
   "email": "mailto:chirobenson@gmail.com",
+  "telephone": "+1-437-258-6917",
   "address": { "@type": "PostalAddress", "addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA" },
   "sameAs": ["https://www.linkedin.com/in/benson-chiro", "https://github.com/Bensylent"],
   "alumniOf": [
@@ -231,8 +232,6 @@ a:hover{text-decoration-thickness:2px}
 .role li::marker{color:var(--link)}
 .role strong{color:var(--ink);font-weight:700;background:linear-gradient(transparent 62%,var(--sky-soft) 62%)}
 .role a{font-size:15px;font-weight:600;white-space:nowrap}
-.step{font-size:14px;color:var(--muted);margin-top:16px;display:flex;align-items:center;gap:8px}
-.step::before{content:"";width:18px;height:2px;background:var(--pink)}
 .about-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,5vw,72px)}
 @media(min-width:960px){.about-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr)}}
 .story{display:grid;gap:18px;max-width:38em}
@@ -266,6 +265,10 @@ a:hover{text-decoration-thickness:2px}
 .reach .alt{display:flex;flex-wrap:wrap;gap:6px 20px;padding-top:16px;border-top:1px solid var(--line)}
 .reach .alt a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 #copied{font-size:15px;min-height:1.4em;color:var(--muted)}
+.reach .phone{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding-top:16px;border-top:1px solid var(--line)}
+.reach .phone span{font-size:15px;color:var(--muted)}
+.reach .phone a{font:500 22px/1.3 var(--serif);color:var(--navy);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.reach .phone a:hover{text-decoration:underline}
 .contact :focus-visible{outline-color:var(--sky)}
 .reach :focus-visible{outline-color:var(--navy)}
 footer{background:#071b30;color:#a9bbcf;font-size:15px;padding-block:24px}
@@ -322,7 +325,7 @@ footer a{color:#d6e2ef}
     <figure class="portrait">
       <div class="ph"><img src="shots/benson.webp" alt="Portrait of Benson Chiro smiling, hands clasped under his chin, wearing a patterned shirt" width="640" height="636" fetchpriority="high"></div>
       <dl class="status">
-        <div><dt>Currently</dt><dd>Studying for an MSc in AI Design and Development at Seneca College, Toronto</dd></div>
+        <div><dt>Currently</dt><dd>Master's student in AI Design and Development at Seneca College, Toronto</dd></div>
         <div><dt>Most recently</dt><dd>Pricing and Data Analyst at Hitachi Construction Machinery Americas</dd></div>
       </dl>
     </figure>
@@ -361,7 +364,7 @@ footer a{color:#d6e2ef}
         <p class="cap illus">Illustrative diagram of the approach. Company data and screens aren't shown.</p>
       </div>
       <div class="body">
-        <p class="ctx">Hitachi Construction Machinery Americas, 2024 to 2026</p>
+        <p class="ctx">Hitachi Construction Machinery Americas, 2023 to 2026</p>
         <h3 id="c1-h">Dealer intelligence and health scoring</h3>
         <p class="lead">A single score that shows decision-makers how each of more than 100 dealers is doing, built from purchasing, inventory, sales and financial data.</p>
         <div class="impact"><div><b>12%</b><span>lift in channel ROI</span></div><div><b>75%</b><span>less manual reporting</span></div></div>
@@ -389,10 +392,10 @@ footer a{color:#d6e2ef}
         <p class="cap illus">Illustrative diagram of the two systems. Company data and screens aren't shown.</p>
       </div>
       <div class="body">
-        <p class="ctx">Hitachi Construction Machinery Americas, 2024 to 2026</p>
+        <p class="ctx">Hitachi Construction Machinery Americas, 2023 to 2026</p>
         <h3 id="c2-h">Pricing intelligence and automation</h3>
         <p class="lead">An LLM-powered tool for competitor pricing, and an enterprise pricing application that handles data, documents and approvals in one place.</p>
-        <div class="impact"><div><b>8+ weeks</b><span>of manual work removed</span></div><div><b>50+</b><span>users of the app</span></div><div><b>$3M+</b><span>in prices corrected</span></div></div>
+        <div class="impact"><div><b>8+ weeks</b><span>of manual work removed</span></div><div><b>50+</b><span>users of the app</span></div><div><b>$3M+</b><span>in pricing discrepancies corrected</span></div></div>
         <p class="tech"><b>Built with</b> LLMs, Azure Synapse, SQL, Dataverse, Power Apps, Power Automate, Power BI, DocuSign, Dynamics 365</p>
       </div>
       <details class="more">
@@ -401,8 +404,8 @@ footer a{color:#d6e2ef}
           <section><h4>The problem</h4><p>Collecting and processing competitor pricing was slow, manual work. Keeping product pricing accurate meant moving data between Azure Synapse, Dataverse and Dynamics 365, producing pricing documents for hundreds of products, and getting them approved.</p></section>
           <section><h4>What I built</h4><ul><li>A generative AI tool that uses an LLM to scrape and process competitor pricing data.</li><li>A Pricing Automation Application with a custom Power Apps interface for navigating and validating pricing data.</li></ul></section>
           <section><h4>My technical approach</h4><ul><li>SQL-based extraction from Azure Synapse and Dataverse behind the Power Apps interface.</li><li>Power Automate fills Word templates for 300+ products, converts them to PDF and emails stakeholders.</li><li>Power Automate and DocuSign handle sign-up, electronic signatures and multi-level approval chains.</li><li>Power BI dashboards embedded in the app, using Dataverse for real-time pricing data and performance metrics.</li></ul></section>
-          <section><h4>My contributions</h4><ul><li>Built the LLM-powered competitor pricing tool.</li><li>Developed the application: data extraction, interface, document automation, approval workflows and embedded dashboards.</li><li>Validated product pricing data in Dynamics 365 Finance &amp; Operations using Azure Synapse.</li></ul></section>
-          <section><h4>Outcome</h4><p>More than 8 weeks of manual competitor-pricing work removed. The application supports 50+ users and cut operational time by 5 hours. Validating pricing data led to corrected prices worth more than $3 million.</p></section>
+          <section><h4>My contributions</h4><ul><li>Built the LLM-powered competitor pricing tool.</li><li>Developed the application: data extraction, interface, document automation, approval workflows and embedded dashboards.</li><li>Identified and corrected pricing discrepancies in Dynamics 365 using Azure Synapse data.</li></ul></section>
+          <section><h4>Outcome</h4><p>More than 8 weeks of manual competitor-pricing work removed. The application supports 50+ users and cut operational time by 5 hours. More than $3 million in pricing discrepancies were identified and corrected.</p></section>
           <section><h4>Technologies</h4><p>Generative AI and LLMs, SQL, Azure Synapse, Dataverse, Power Apps, Power Automate, Power BI, DocuSign, Dynamics 365 Finance &amp; Operations.</p></section>
         </div>
       </details>
@@ -508,7 +511,7 @@ footer a{color:#d6e2ef}
         <article class="pcard" id="assistant" aria-labelledby="p2-h">
           <figure class="shot"><img src="shots/project-assistant.webp" srcset="shots/project-assistant-640.webp 640w, shots/project-assistant.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="Project Assistant dashboard with sprint progress, overdue and blocked counts, task lists, and a chat panel answering a question about a team member" width="1200" height="806" loading="lazy"></figure>
           <p class="cap">The assistant shows how it read each question (person, projects, dates, statuses) above its answer.</p>
-          <p class="ctx">Group project for MAI 104, December 2026</p>
+          <p class="ctx">Group project for Seneca's AI Project Management course, December 2026</p>
           <h4 id="p2-h">AI Project Assistant: ask a sprint board questions in plain English</h4>
           <p class="lead">Upload a sprint's tasks as a CSV, get a dashboard, and ask questions answered by a small language model running on your own laptop.</p>
           <p class="tech"><b>Built with</b> Python, FastAPI, SQLite, Ollama, Qwen2.5</p>
@@ -545,26 +548,17 @@ footer a{color:#d6e2ef}
           <p class="where">Georgia, USA</p>
           <div class="role">
             <h4>Pricing and Data Analyst, Business Development</h4>
-            <p class="rd">Apr 2024 to Jun 2026</p>
             <ul>
-              <li>Designed a Dealer Health Score for 100+ dealers with cross-functional teams, driving a <strong>12% lift in channel ROI</strong>. <a href="#dealer-health">Case study</a></li>
-              <li>Automated Python and SQL pipelines in Azure Synapse for daily sales, inventory and P&amp;L data, cutting manual reporting time by <strong>75%</strong>.</li>
-              <li>Built an LLM-powered competitor pricing tool that removed <strong>more than 8 weeks</strong> of manual work. <a href="#pricing">Case study</a></li>
-              <li>Developed a pricing automation application used by <strong>50+ people</strong>, generating pricing pages for 300+ products with DocuSign approval workflows.</li>
-              <li>Validated pricing data in Dynamics 365 and corrected prices worth <strong>more than $3 million</strong>.</li>
-              <li>Improved budget forecast accuracy with SARIMA and LSTM models, and built a Power Apps budget tracker with Finance. <a href="#forecasting">Case study</a></li>
-              <li>Automated the monthly flash report in Python, cutting reporting turnaround by <strong>3 days</strong>.</li>
+              <li>Built an LLM-powered tool to scrape, process and analyze competitor pricing, eliminating <strong>8+ weeks</strong> of manual work. <a href="#pricing">Case study</a></li>
+              <li>Designed a Dealer Health Score for 100+ dealers and aligned cross-functional stakeholders on its drivers, driving a <strong>12% increase in channel ROI</strong>. <a href="#dealer-health">Case study</a></li>
+              <li>Automated daily sales, inventory and P&amp;L reporting with Python and SQL pipelines in Azure Synapse (<strong>75% less manual effort</strong>), and the monthly dealer flash report (delivered <strong>3 days sooner</strong>).</li>
+              <li>Built a pricing application for <strong>50+ users</strong> that automates approvals and pricing pages for 300+ products, saving 5 hours of operational effort.</li>
+              <li>Identified and corrected <strong>more than $3 million</strong> in pricing discrepancies in Dynamics 365.</li>
+              <li>Improved budget forecast accuracy with SARIMA and LSTM models that flag variances, and built a Power Apps tracker that centralizes departmental forecasts. <a href="#forecasting">Case study</a></li>
+              <li>Measured dealer training ROI by linking training completion to service feedback and sales conversion.</li>
+              <li>Extracted cost data from <strong>10,000+ scanned invoices</strong> with OCR and spaCy, automated a monthly UCC filings ETL pipeline, and built Power BI product-line margin dashboards.</li>
             </ul>
           </div>
-          <div class="role">
-            <h4>Pricing Data Analyst, Product Management</h4>
-            <p class="rd">Nov 2023 to Mar 2024</p>
-            <ul>
-              <li>Extracted cost data from <strong>10,000+ scanned invoices</strong> with OCR and spaCy and loaded it into Azure Synapse.</li>
-              <li>Automated an ETL pipeline for monthly Uniform Commercial Code filings and built a Power BI margin dashboard across product lines.</li>
-            </ul>
-          </div>
-          <p class="step">Moved from Product Management to Business Development in April 2024</p>
         </div>
       </li>
       <li class="job">
@@ -591,7 +585,7 @@ footer a{color:#d6e2ef}
             <h4>Data Scientist Consultant</h4>
             <ul>
               <li>Led a four-person team building CatBoost and linear regression models that forecast hourly inbound call volume with <strong>over 80% accuracy</strong>.</li>
-              <li>Put the forecasts into the scheduling process, raising workforce utilization by <strong>13%</strong> and cutting both overtime and idle time.</li>
+              <li>Put the forecasts into the scheduling process, raising workforce utilization by <strong>13%</strong> and reducing overtime, idle time and customer wait times.</li>
             </ul>
           </div>
         </div>
@@ -629,7 +623,7 @@ footer a{color:#d6e2ef}
         <div>
           <h3>Education</h3>
           <ul class="edu">
-            <li><b>MSc, AI Design and Development</b><span>Seneca College, Toronto. Started September 2026</span></li>
+            <li><b>Master's, AI Design and Development</b><span>Seneca College, Data Science School, Toronto. September 2026 to present</span></li>
             <li><b>MSc, Business Analytics</b><span>Emory University, Goizueta Business School. May 2023</span></li>
             <li><b>BSc, Computer Science</b><span>Harare Institute of Technology. August 2020</span></li>
           </ul>
@@ -648,7 +642,7 @@ footer a{color:#d6e2ef}
         <div><h4>Application development</h4><p>FastAPI, APIs, Python applications, Power Apps, Dataverse</p></div>
         <div><h4>Business intelligence</h4><p>Power BI, data visualization, predictive analytics, forecasting</p></div>
       </div>
-      <p class="also">Also used in my work: TensorFlow, XGBoost, OpenCV, spaCy, Spark, Snowflake, AWS, Google BigQuery, Tableau, Power Automate, Plotly Dash, R and Java.</p>
+      <p class="also">Also used in my work: TensorFlow, XGBoost, OpenCV, spaCy, Hugging Face Transformers, Ollama, Claude, OpenAI GPT-4, PySpark, Kafka, Snowflake, Azure Databricks, AWS, Google BigQuery, Flask, Plotly Dash, Playwright, Tableau, Power Automate, Dynamics 365, JavaScript, R and Java.</p>
     </div>
   </div>
 </section>
@@ -670,6 +664,7 @@ footer a{color:#d6e2ef}
         <button class="btn btn-ghost" id="copy" type="button">Copy email</button>
       </div>
       <p id="copied" role="status"></p>
+      <p class="phone"><span>Phone</span><a href="tel:+14372586917">437&#8209;258&#8209;6917</a></p>
       <div class="alt">
         <a href="https://www.linkedin.com/in/benson-chiro">LinkedIn</a>
         <a href="https://github.com/Bensylent">GitHub</a>
@@ -689,8 +684,8 @@ footer a{color:#d6e2ef}
   <div class="rv-box">
     <div class="rv-top"><h2 id="rv-h">My resume</h2><button class="btn btn-ghost" id="rv-x" type="button">Close</button></div>
     <p class="rv-note">Downloading isn't available in this view, so here's my resume to read. For a PDF copy, email chirobenson@gmail.com.</p>
-    <img src="shots/resume-page-1.webp" loading="lazy" alt="Resume of Benson Chiro, page 1 of 2" width="1100" height="1469">
-    <img src="shots/resume-page-2.webp" loading="lazy" alt="Resume of Benson Chiro, page 2 of 2" width="1100" height="1469">
+    <img src="shots/resume-page-1.webp" loading="lazy" alt="Resume of Benson Chiro, page 1 of 2" width="1100" height="1424">
+    <img src="shots/resume-page-2.webp" loading="lazy" alt="Resume of Benson Chiro, page 2 of 2" width="1100" height="1424">
   </div>
 </div>
 <p class="toast" id="toast" role="status" hidden></p>
