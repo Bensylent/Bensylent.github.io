@@ -1,454 +1,736 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Benson Chiro portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of an AI and machine learning engineer. Visitors read an introduction with a portrait, download or view a resume, see what he does, browse three projects with real app screenshots in swipeable galleries, then read his work history, skills and education and copy an email address. Deep navy page with sky-blue and pink accents. Also called a resume site, personal site or developer portfolio.">
+<title>Benson Chiro | Applied AI &amp; Machine Learning Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of an applied AI and machine learning engineer. Visitors read a short introduction with a portrait, scan four headline results, open detailed case studies with screenshots and diagrams, then read a work timeline, an about section with skills and education, and get in touch by email. Light warm off-white page with navy, sky-blue and a touch of pink. Also called a resume site, personal site or developer portfolio.">
+<meta name="description" content="Applied AI and machine learning engineer in Toronto. I build predictive models, data pipelines and LLM-powered tools that solve real business problems.">
+<meta name="author" content="Benson Chiro">
+<link rel="canonical" href="https://bensylent.github.io/">
+<meta name="theme-color" content="#0a2540">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Benson Chiro">
+<meta property="og:title" content="Benson Chiro | Applied AI &amp; Machine Learning Engineer">
+<meta property="og:description" content="I build AI and data solutions that solve real problems: predictive models, data pipelines, decision-support tools and LLM-powered applications.">
+<meta property="og:url" content="https://bensylent.github.io/">
+<meta property="og:image" content="https://bensylent.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Benson Chiro, Applied AI and Machine Learning Engineer in Toronto: I build AI and data solutions that solve real problems.">
+<meta property="og:locale" content="en_CA">
+<meta property="profile:first_name" content="Benson">
+<meta property="profile:last_name" content="Chiro">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Benson Chiro | Applied AI &amp; Machine Learning Engineer">
+<meta name="twitter:description" content="I build AI and data solutions that solve real problems: predictive models, data pipelines, decision-support tools and LLM-powered applications.">
+<meta name="twitter:image" content="https://bensylent.github.io/og-image.jpg">
+<meta name="twitter:image:alt" content="Benson Chiro, Applied AI and Machine Learning Engineer in Toronto.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="shots/benson.webp" type="image/webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Benson Chiro",
+  "jobTitle": "Applied AI & Machine Learning Engineer",
+  "url": "https://bensylent.github.io/",
+  "image": "https://bensylent.github.io/shots/benson.webp",
+  "email": "mailto:chirobenson@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA" },
+  "sameAs": ["https://www.linkedin.com/in/benson-chiro", "https://github.com/Bensylent"],
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Emory University" },
+    { "@type": "CollegeOrUniversity", "name": "Harare Institute of Technology" }
+  ],
+  "knowsAbout": ["Applied AI", "Machine learning", "Predictive analytics", "Data engineering", "Large language models", "Business intelligence", "Forecasting"]
+}
+</script>
+<script>document.documentElement.classList.remove('no-js')</script>
 <style>
-:root{color-scheme:dark;--sea:#0a2540;--deep:#071b30;--sky:#8fd3ff;--pink:#ff5c8a;--ink:#fff;--mute:#bcd0e6;--line:rgba(143,211,255,.22)}
-:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-img{max-width:100%;display:block;height:auto}
-a{color:var(--sky);text-underline-offset:3px}
-a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--sky);outline-offset:3px;border-radius:6px}
-h1,h2,h3,h4,p,figure{margin:0}
-.band{padding-block:clamp(48px,6.5vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin-inline:auto}
-.axis{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
-@media(min-width:900px){.axis{grid-template-columns:210px minmax(0,1fr);gap:56px}}
-h2{font-weight:300;font-size:clamp(34px,4.2vw,50px);line-height:1.05;letter-spacing:-.01em}
-.scroll{overflow-x:auto}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--sky);color:var(--sea);font:600 16px/1 inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+:root{color-scheme:light;--paper:#f7f5f1;--surface:#fff;--stone:#efebe4;--line:#ddd8ce;--navy:#0a2540;--navy-2:#14385f;--ink:#0a2540;--muted:#4a5a6c;--sky:#8fd3ff;--sky-soft:#e3f3fd;--link:#0b6aa6;--pink:#ff5c8a;--serif:"Newsreader",Georgia,"Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--r:10px}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+*{min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4,p,figure,dl,dd,ol,ul{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.012em}
+h2{font-size:clamp(32px,3.8vw,48px);line-height:1.08}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:max(20px,4vw)}
+.sec{padding-block:clamp(72px,9vw,136px)}
+.sec-head{display:grid;gap:14px;max-width:44em;margin-bottom:clamp(36px,5vw,60px)}
+.sec-head p{color:var(--muted);font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;border:1.5px solid var(--navy);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;white-space:nowrap}
 .btn svg{width:18px;height:18px;flex:none}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-.btn.ghost:hover{border-color:var(--sky)}
-.btn:not(.ghost):hover{background:#b3e2ff}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:var(--navy-2);border-color:var(--navy-2)}
+.btn-ghost{background:transparent;color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:var(--navy);color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.top{position:sticky;top:0;z-index:20;background:rgba(247,245,241,.96);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:17px;margin-right:auto}
+.brand i{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--navy);color:var(--sky);font:700 14px/1 var(--sans);font-style:normal;letter-spacing:-.5px}
+.nav{display:flex;align-items:center;gap:4px}
+.nav ul{list-style:none;padding:0;display:flex;gap:2px}
+.nav ul a{display:block;color:var(--muted);text-decoration:none;font-size:16px;font-weight:500;padding:10px 12px;border-radius:8px}
+.nav ul a:hover{color:var(--ink);background:var(--stone)}
+.nav a[aria-current=true]{color:var(--ink)}
+.nav a[aria-current=true]::after{content:"";display:block;height:2px;background:var(--sky);margin-top:3px;border-radius:2px}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px;margin-left:10px}
+.menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 15px/1 var(--sans);cursor:pointer}
+.menu-btn svg{width:18px;height:18px}
+@media(max-width:880px){
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);padding:8px max(20px,4vw) 20px;flex-direction:column;align-items:stretch;box-shadow:0 16px 30px rgba(10,37,64,.08)}
+  .nav.open,.no-js .nav{display:flex}
+  .no-js .nav{position:static;box-shadow:none;border:0}
+  .nav ul{flex-direction:column}
+  .nav ul a{padding:14px 8px;font-size:17px;border-bottom:1px solid var(--line);border-radius:0}
+  .nav a[aria-current=true]::after{display:none}
+  .nav .btn{margin:16px 0 0;min-height:50px}
+}
+.hero{padding-block:clamp(48px,7vw,104px) clamp(64px,8vw,120px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(44px,6vw,80px);align-items:center}
+@media(min-width:960px){.hero .wrap{grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr)}}
+.who{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;font-size:17px}
+.who b{font-weight:700}
+.who span{color:var(--muted)}
+.hero h1{font-size:clamp(34px,3.9vw,52px);line-height:1.1;margin-top:16px;max-width:17em}
+.intro{display:grid;gap:14px;margin-top:28px;max-width:37em;font-size:clamp(17px,1.5vw,19px);color:#2c3f55}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:36px}
+.text-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;font-weight:600;color:var(--navy)}
+.text-link svg{width:18px;height:18px}
+.portrait{justify-self:center;width:100%;max-width:420px}
+.ph{background:var(--sky);border-radius:22px;padding:20px 20px 0}
+.ph img{width:100%;aspect-ratio:640/636;object-fit:cover;border-radius:14px 14px 0 0}
+.status{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin:-40px 18px 0;position:relative;padding:18px 20px;display:grid;gap:12px;box-shadow:0 10px 30px rgba(10,37,64,.08)}
+.status div{display:grid;gap:2px}
+.status dt{font-size:14px;color:var(--muted)}
+.status dd{font-size:16px;font-weight:500;line-height:1.4}
+.impact-band{background:var(--navy);color:#fff;padding-block:clamp(56px,7vw,96px)}
+.impact-band h2{font-size:clamp(26px,2.6vw,34px);color:#fff}
+.impact-band .lead{color:#c6d4e4;margin-top:10px;max-width:40em}
+.stats{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;margin-top:clamp(32px,4vw,48px);border-top:1px solid rgba(143,211,255,.3)}
+.stats li{padding:28px 28px 8px 0;display:grid;gap:10px;align-content:start}
+@media(min-width:1000px){.stats li+li{padding-left:28px;border-left:1px solid rgba(143,211,255,.3)}}
+.stats .n{font:500 clamp(44px,4.2vw,58px)/1 var(--serif);color:var(--sky);letter-spacing:-.02em;white-space:nowrap}
+.stats .t{color:#e4ecf5;font-size:16px;line-height:1.5}
+.stats a{color:#fff;font-size:15px;font-weight:600;text-decoration-color:var(--pink)}
+.impact-band :focus-visible{outline-color:var(--sky)}
+.case{display:grid;grid-template-columns:minmax(0,1fr);gap:28px clamp(32px,4.5vw,64px);padding-block:clamp(40px,5vw,64px);border-top:1px solid var(--line);scroll-margin-top:84px}
+@media(min-width:960px){.case{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center}.case.flip .media{order:2}}
+.case .body{display:grid;gap:16px;align-content:start}
+.ctx{font-size:15px;color:var(--muted);font-weight:500}
+.case h3{font-size:clamp(27px,2.7vw,36px);line-height:1.1}
+.case .lead{font-size:18px;color:#2c3f55}
+.impact{display:flex;flex-wrap:wrap;gap:14px 32px;padding:16px 0;border-block:1px solid var(--line)}
+.impact div{display:grid;gap:2px}
+.impact b{font:500 clamp(32px,3vw,42px)/1 var(--serif);color:var(--navy)}
+.impact b.word{font-size:clamp(24px,2.2vw,28px);line-height:1.15}
+.impact span{font-size:15px;color:var(--muted);line-height:1.4}
+.tech{font-size:15px;color:var(--muted)}
+.tech b{color:var(--ink);font-weight:600}
+.flag{justify-self:start;display:inline-block;font-size:14px;font-weight:600;color:#7a1036;background:#ffe3ec;border-radius:6px;padding:3px 9px;margin-top:6px}
+.links{display:flex;flex-wrap:wrap;gap:10px 14px}
+.links .btn{min-height:44px;padding:0 18px;font-size:15px}
+.media{display:grid;gap:10px}
+.cap{font-size:14px;color:var(--muted)}
+.cap.illus{display:flex;gap:8px;align-items:baseline}
+.cap.illus::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--pink);flex:none;transform:translateY(-1px)}
+.more{grid-column:1/-1;order:3;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.more summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:12px 20px;cursor:pointer;font-weight:600;color:var(--navy);border-radius:var(--r)}
+.more summary::-webkit-details-marker{display:none}
+.more summary:hover{background:var(--stone)}
+.more summary .ic{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--navy);display:grid;place-items:center;flex:none;transition:transform .2s}
+.more summary .ic svg{width:14px;height:14px}
+.more[open] summary .ic{transform:rotate(45deg)}
+.more .c,.more[open] .o{display:none}
+.more[open] .c{display:inline}
+.parts{display:grid;grid-template-columns:minmax(0,1fr);gap:28px 48px;padding:8px 20px 28px;border-top:1px solid var(--line);padding-top:24px}
+@media(min-width:760px){.parts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.parts h4,.parts h5{font:600 16px/1.3 var(--sans);color:var(--navy);margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.parts h4::before,.parts h5::before{content:"";width:14px;height:2px;background:var(--sky);border-radius:2px}
+.parts p,.parts li{font-size:16px;color:#2c3f55;line-height:1.6}
+.parts ul{padding-left:18px;display:grid;gap:6px}
+.parts li::marker{color:var(--link)}
+.diagram{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:clamp(18px,2.4vw,28px);display:grid;gap:14px}
+.d-row{display:grid;gap:8px;align-content:start}
+.d-label{font-size:14px;font-weight:600;color:var(--muted)}
+.d-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.d-chips span{background:var(--stone);border-radius:8px;padding:10px 12px;font-size:15px;font-weight:500;line-height:1.3}
+.d-chips.m span{background:var(--sky-soft);color:#0b4a73}
+.d-down{display:grid;place-items:center;color:var(--link)}
+.d-down svg{width:22px;height:22px}
+.d-out{background:var(--navy);color:#fff;border-radius:8px;padding:14px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.d-out b{font:500 22px/1.2 var(--serif);color:var(--sky)}
+.d-out span{font-size:15px;color:#d6e2ef}
+.lanes{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+@media(min-width:520px){.lanes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.chain{list-style:none;padding:0;display:grid;justify-items:start;gap:0}
+.chain li{display:grid;justify-items:start}
+.chain li+li::before{content:"";width:2px;height:12px;background:var(--link);margin-left:18px}
+.chain span{background:var(--stone);border-radius:8px;padding:9px 12px;font-size:15px;font-weight:500;line-height:1.3}
+.chain .m{background:var(--sky-soft);color:#0b4a73}
+.chain .o{background:var(--navy);color:#fff}
+.gal{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:6px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start}
+.slide img{border-radius:6px;width:100%;background:var(--stone)}
+.slide figcaption{font-size:14px;color:var(--muted);margin-top:10px;padding-inline:4px}
+.gal-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px;padding:0 4px}
+.gal-nav .count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.gal-nav div{display:flex;gap:8px}
+.gal-nav button{min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--navy);font:600 15px/1 var(--sans);cursor:pointer}
+.gal-nav button:hover:not(:disabled){border-color:var(--navy)}
+.gal-nav button:disabled{opacity:.45;cursor:default}
+.shot{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:10px}
+.shot img{border-radius:6px}
+.other{margin-top:clamp(56px,7vw,96px)}
+.other>h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:8px}
+.other>p{color:var(--muted);margin-bottom:28px;max-width:40em}
+.pgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:1000px){.pgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,22px);display:grid;gap:16px;align-content:start;scroll-margin-top:84px}
+.pcard .gal,.pcard .shot{border:0;padding:0;background:transparent}
+.pcard h4{font:500 clamp(24px,2.3vw,30px)/1.12 var(--serif)}
+.pcard .lead{color:#2c3f55}
+.pcard .more{background:var(--paper)}
+.pcard .parts{grid-template-columns:minmax(0,1fr)}
+.xp{background:var(--surface);border-block:1px solid var(--line)}
+.tl{list-style:none;padding:0;display:grid;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+@media(min-width:900px){.tl::before{left:207px}}
+.job{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:6px 56px;padding:0 0 clamp(36px,4vw,52px) 36px}
+@media(min-width:900px){.job{grid-template-columns:180px minmax(0,1fr);padding-left:0}}
+.job::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--surface);border:3px solid var(--navy)}
+@media(min-width:900px){.job::before{left:200px}}
+.job.now::before{background:var(--sky)}
+.job .when{font-size:15px;font-weight:600;color:var(--muted);line-height:1.5}
+.job .org{font:500 clamp(22px,2.2vw,27px)/1.2 var(--serif)}
+.job .where{font-size:15px;color:var(--muted);margin-top:2px}
+.role{margin-top:18px}
+.role h4{font:600 17px/1.35 var(--sans)}
+.role .rd{font-size:15px;color:var(--muted)}
+.role ul{margin-top:10px;padding-left:18px;display:grid;gap:8px;max-width:48em}
+.role li{color:#2c3f55}
+.role li::marker{color:var(--link)}
+.role strong{color:var(--ink);font-weight:700;background:linear-gradient(transparent 62%,var(--sky-soft) 62%)}
+.role a{font-size:15px;font-weight:600;white-space:nowrap}
+.step{font-size:14px;color:var(--muted);margin-top:16px;display:flex;align-items:center;gap:8px}
+.step::before{content:"";width:18px;height:2px;background:var(--pink)}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,5vw,72px)}
+@media(min-width:960px){.about-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr)}}
+.story{display:grid;gap:18px;max-width:38em}
+.story p{font-size:18px;color:#2c3f55}
+.story p:first-child{font:400 clamp(24px,2.4vw,30px)/1.3 var(--serif);color:var(--ink)}
+.aside{display:grid;gap:28px;align-content:start}
+.aside h3{font:600 17px/1.3 var(--sans);margin-bottom:12px}
+.edu{list-style:none;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.edu li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;gap:2px}
+.edu b{font-weight:600}
+.edu span{font-size:15px;color:var(--muted)}
+.skills{margin-top:clamp(56px,7vw,96px)}
+.skills>h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:24px}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;border-top:2px solid var(--navy)}
+.sk div{padding:20px 24px 20px 0}
+@media(min-width:1000px){.sk div+div{padding-left:24px;border-left:1px solid var(--line)}}
+.sk h4{font:600 17px/1.3 var(--sans);margin-bottom:10px}
+.sk p{color:#2c3f55;line-height:1.7}
+.also{margin-top:20px;font-size:15px;color:var(--muted);max-width:60em}
+.contact{background:var(--navy);color:#fff;padding-block:clamp(72px,9vw,128px)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media(min-width:960px){.contact .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:end}}
+.contact h2{color:#fff;font-size:clamp(32px,3.6vw,48px);line-height:1.1}
+.contact .msg{display:grid;gap:14px;margin-top:22px;max-width:36em;color:#d3deea;font-size:18px}
+.reach{background:#fff;color:var(--ink);border-radius:16px;padding:clamp(22px,3vw,32px);display:grid;gap:18px}
+.reach .k{font-size:15px;color:var(--muted)}
+.reach .mail{font:500 clamp(24px,2.6vw,32px)/1.2 var(--serif);color:var(--navy);text-decoration:none;overflow-wrap:anywhere}
+.reach .mail:hover{text-decoration:underline}
+.reach .row{display:flex;flex-wrap:wrap;gap:10px}
+.reach .row .btn{min-height:46px;padding:0 20px;font-size:15px}
+.reach .alt{display:flex;flex-wrap:wrap;gap:6px 20px;padding-top:16px;border-top:1px solid var(--line)}
+.reach .alt a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+#copied{font-size:15px;min-height:1.4em;color:var(--muted)}
+.contact :focus-visible{outline-color:var(--sky)}
+.reach :focus-visible{outline-color:var(--navy)}
+footer{background:#071b30;color:#a9bbcf;font-size:15px;padding-block:24px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+footer a{color:#d6e2ef}
+.rv{position:fixed;inset:0;z-index:50;background:rgba(7,27,48,.75);overflow:auto;padding:max(16px,4vw) max(12px,4vw)}
+.rv[hidden]{display:none}
+.rv-box{max-width:860px;margin:0 auto;background:var(--paper);border-radius:16px;padding:clamp(14px,2.4vw,24px)}
+.rv-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.rv-top h2{font-size:clamp(26px,3vw,34px)}
+.rv-note{color:var(--muted);font-size:15px;margin:10px 0 16px}
+.rv img{width:100%;border-radius:8px;background:#fff;margin-top:12px;border:1px solid var(--line)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;background:var(--navy);color:#fff;font-weight:600;padding:12px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(10,37,64,.3);font-size:15px;max-width:calc(100vw - 32px)}
+.toast[hidden]{display:none}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<style>
-nav{background:var(--deep);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:8px 16px;min-height:64px;flex-wrap:wrap}
-nav .me{font-weight:600;color:var(--ink);text-decoration:none;font-size:17px;margin-right:auto;padding:10px 0}
-nav .links{display:flex;gap:2px;scrollbar-width:none}
-nav .links::-webkit-scrollbar{display:none}
-nav .links a{color:var(--mute);text-decoration:none;font-size:15px;padding:12px 10px;flex:none}
-nav .links a:hover{color:var(--ink)}
-nav .btn{min-height:40px;padding:0 16px;font-size:15px}
-@media(min-width:900px){nav{position:sticky;top:0;z-index:5}}
-@media(max-width:899px){nav .wrap{padding-block:6px}nav .links{order:3;width:100%;margin-inline:-10px}}
-</style>
-<nav aria-label="Main">
+<header class="top">
   <div class="wrap">
-    <a class="me" href="#about">Benson Chiro</a>
-    <div class="links scroll">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <a class="btn" href="Benson-Chiro-Resume.pdf" download data-resume><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Resume</a>
-  </div>
-</nav>
-
-<style>
-.intro{padding-block:clamp(48px,7vw,112px)}
-.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(40px,5vw,72px);align-items:center}
-@media(min-width:960px){.intro .wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}}
-.role{color:var(--sky);font-weight:600;font-size:17px}
-h1{font-weight:300;font-size:clamp(48px,7.4vw,96px);line-height:1;letter-spacing:-.025em;margin:12px 0 0}
-.lede{font-size:clamp(20px,2vw,24px);line-height:1.4;margin-top:22px;max-width:30em}
-.bio{display:grid;gap:14px;margin-top:22px;max-width:40em}
-.bio p{color:var(--mute)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.cta .btn:first-child{min-height:54px;padding:0 26px;font-size:17px}
-.portrait{position:relative;max-width:440px;width:100%;justify-self:center}
-.ph{background:var(--sky);border-radius:28px;padding:22px 22px 0;overflow:hidden}
-.ph img{border-radius:18px 18px 0 0;width:100%;aspect-ratio:640/636;object-fit:cover}
-.how{background:#fff;color:var(--sea);border-radius:18px;padding:18px 20px;margin:-48px 16px 0;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.how .k{font-size:14px;color:#4a6584}
-.chain{list-style:none;margin:8px 0 10px;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-weight:600;font-size:18px}
-.chain li{display:flex;align-items:center;gap:8px}
-.chain li+li::before{content:"";width:18px;height:2px;background:var(--pink);display:block}
-.how .sm{font-size:15px;line-height:1.45;color:#2b4766}
-@media(max-width:959px){.portrait{max-width:380px}}
-</style>
-<header class="band intro" id="about">
-  <div class="wrap">
-    <div>
-      <p class="role">AI &amp; Machine Learning Engineer in Toronto</p>
-      <h1>Benson Chiro</h1>
-      <p class="lede">I turn messy business data into machine learning models, automated pipelines and AI tools that people use to make decisions.</p>
-      <div class="bio">
-        <p>I have more than six years of experience in data analytics, data modeling and software development, most recently as a Pricing and Data Analyst at Hitachi Construction Machinery Americas. I hold an MSc in Business Analytics from Emory University and a BSc in Computer Science, and I'm studying for an MSc in AI Design and Development at Seneca.</p>
-        <p>Working with business data inside a company taught me that most teams don't need more technology. They need their data and processes organized properly, so the right tools, simple or advanced, actually work. These days I'm building explainable prediction models, AI tutors that adapt to each learner, and assistants that run small language models on a laptop.</p>
-      </div>
-      <div class="cta">
-        <a class="btn" href="Benson-Chiro-Resume.pdf" download data-resume><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download My Resume</a>
-        <a class="btn ghost" href="#projects">See my projects</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/benson-chiro">LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/Bensylent">GitHub</a>
-      </div>
-    </div>
-    <figure class="portrait">
-      <div class="ph"><img src="shots/benson.webp" alt="Portrait of Benson Chiro" width="640" height="636"></div>
-      <div class="how">
-        <p class="k">How I work</p>
-        <ol class="chain"><li>Business</li><li>Data</li><li>Technology</li></ol>
-        <p class="sm">Data first, automation where it makes sense, and AI where it adds value. It's the same approach behind Kairo, the data and automation practice I founded.</p>
-      </div>
-    </figure>
+    <a class="brand" href="#home"><i aria-hidden="true">BC</i>Benson Chiro</a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-ghost" href="Benson-Chiro-Resume.pdf" download data-resume><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Resume</a>
+    </nav>
   </div>
 </header>
 
-<style>
-.do{background:var(--sky);color:var(--sea)}
-.do h2{color:var(--sea)}
-.do .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:28px 32px}
-.do h3{font-size:21px;font-weight:600;line-height:1.25}
-.do p{font-size:16px;line-height:1.5;margin-top:8px;color:#123a5e}
-.do .tools{font-size:14px;font-weight:600;margin-top:12px;color:#0a2540}
-.do .grid>div{border-top:2px solid var(--sea);padding-top:16px}
-</style>
-<section class="band do" aria-labelledby="do-h">
-  <div class="wrap axis">
-    <h2 id="do-h">What I do</h2>
-    <div class="grid">
-      <div><h3>Make data trustworthy</h3><p>Assess, clean, consolidate and model data so every report and model starts from numbers people trust.</p><p class="tools">SQL, Azure Synapse, data modeling</p></div>
-      <div><h3>Automate repetitive work</h3><p>Turn manual reporting and copy-paste processes into reliable pipelines and workflows.</p><p class="tools">Python, ETL, Power Automate, APIs</p></div>
-      <div><h3>Build decision tools</h3><p>Dashboards, segmentation and forecasting that show what's really happening in sales, pricing, inventory and operations.</p><p class="tools">Power BI, Plotly Dash, time series</p></div>
-      <div><h3>Apply AI where it helps</h3><p>Machine learning models, LLMs and document AI, used where they solve a real problem.</p><p class="tools">PyTorch, gradient boosting, LLMs, OCR</p></div>
+<main id="main">
+
+<section class="hero" id="home" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div>
+      <p class="who"><b>Benson Chiro</b><span>Applied AI &amp; Machine Learning Engineer, Toronto</span></p>
+      <h1 id="hero-h">I build AI and data solutions that solve real problems.</h1>
+      <div class="intro">
+        <p>I'm Benson, an applied AI and machine learning professional based in Toronto. I work across machine learning, data engineering and software development to turn complex data and everyday business challenges into practical tools people can actually use.</p>
+        <p>My experience spans building predictive models, automating business processes, developing decision-support tools and creating AI-powered applications.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#work">Explore My Work</a>
+        <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+        <a class="text-link" href="Benson-Chiro-Resume.pdf" download data-resume><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download resume (PDF)</a>
+      </div>
     </div>
+    <figure class="portrait">
+      <div class="ph"><img src="shots/benson.webp" alt="Portrait of Benson Chiro smiling, hands clasped under his chin, wearing a patterned shirt" width="640" height="636" fetchpriority="high"></div>
+      <dl class="status">
+        <div><dt>Currently</dt><dd>Studying for an MSc in AI Design and Development at Seneca College, Toronto</dd></div>
+        <div><dt>Most recently</dt><dd>Pricing and Data Analyst at Hitachi Construction Machinery Americas</dd></div>
+      </dl>
+    </figure>
   </div>
 </section>
 
-<style>
-.proj-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:clamp(36px,5vw,64px)}
-.proj-head p{color:var(--mute);max-width:34em}
-.jump{display:flex;flex-wrap:wrap;gap:8px}
-.jump a{font-size:15px;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:9px 16px}
-.jump a:hover{border-color:var(--sky)}
-.proj{display:grid;gap:clamp(64px,8vw,112px)}
-.p{display:grid;gap:24px;scroll-margin-top:84px}
-.p .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.p .when{color:var(--sky);font-size:15px;font-weight:600;margin-right:6px}
-.tag{font-size:13px;color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
-.p h3{font-size:clamp(28px,3.2vw,40px);font-weight:400;line-height:1.1;letter-spacing:-.01em;max-width:24em}
-.p .sum{color:var(--mute);max-width:48em;font-size:18px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px 32px}
-.facts div{border-top:2px solid var(--sky);padding-top:12px}
-.facts h4{font-size:15px;font-weight:600;color:var(--sky);margin-bottom:6px}
-.facts p{font-size:16px;color:var(--mute)}
-.feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 32px}
-.feat li{padding-left:20px;position:relative;color:var(--mute);font-size:16px}
-.feat li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--sky)}
-.feat b{color:var(--ink);font-weight:600}
-.links-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.gal{background:var(--deep);border:1px solid var(--line);border-radius:20px;padding:clamp(12px,1.6vw,18px)}
-.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:12px}
-.track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:start;min-width:0}
-.slide img{border-radius:12px;width:100%;background:#f3f1ec}
-.slide figcaption{font-size:15px;color:var(--mute);margin-top:12px;padding-inline:4px}
-.gal-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px;padding-inline:4px}
-.gal-nav .count{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
-.gal-nav div{display:flex;gap:8px}
-.gal-nav button{min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 15px/1 inherit;font-family:inherit;cursor:pointer}
-.gal-nav button:hover:not(:disabled){border-color:var(--sky)}
-.gal-nav button:disabled{opacity:.4;cursor:default}
-.shot{background:var(--deep);border:1px solid var(--line);border-radius:20px;padding:clamp(12px,1.6vw,18px)}
-.shot img{border-radius:12px}
-.shot figcaption{font-size:15px;color:var(--mute);margin-top:12px;padding-inline:4px}
-.note{font-size:14px;color:var(--mute)}
-</style>
-<section class="band" id="projects" aria-labelledby="proj-h">
+<section class="impact-band" aria-labelledby="impact-h">
   <div class="wrap">
-    <div class="proj-head">
-      <h2 id="proj-h">Projects</h2>
-      <div class="jump" aria-label="Jump to a project"><a href="#smartstudy">SmartStudy</a><a href="#los">LOS Intelligence</a><a href="#assistant">AI Project Assistant</a></div>
+    <h2 id="impact-h">Selected results</h2>
+    <p class="lead">Measured outcomes from my work at Hitachi Construction Machinery Americas. Each one links to the case study behind it.</p>
+    <ul class="stats">
+      <li><p class="n">12%</p><p class="t">lift in channel ROI from a Dealer Health Score covering more than 100 dealers.</p><a href="#dealer-health">Dealer intelligence case study</a></li>
+      <li><p class="n">75%</p><p class="t">less time on manual reporting after I automated daily sales, inventory and P&amp;L data pipelines.</p><a href="#dealer-health">See how the pipelines fit in</a></li>
+      <li><p class="n">8+ weeks</p><p class="t">of manual competitor-pricing work replaced by an LLM-powered tool.</p><a href="#pricing">Pricing intelligence case study</a></li>
+      <li><p class="n">50+</p><p class="t">people using the pricing automation application I built.</p><a href="#pricing">Pricing automation case study</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="work-h">Featured work</h2>
+      <p>I've put my work at Hitachi Construction Machinery Americas first, because that's where my models and tools supported real business decisions. My own projects follow. Open any case study for the full breakdown: the problem, what I built, how, my part in it, and the result.</p>
     </div>
-    <div class="proj">
 
-      <article class="p" id="smartstudy">
-        <div class="meta"><span class="when">Nov to Dec 2026</span><span class="tag">JavaScript</span><span class="tag">Claude AI</span><span class="tag">Web Speech API</span><span class="tag">Playwright</span><span class="tag">Accessibility</span></div>
-        <h3>SmartStudy: a personal AI tutor for high school STEM</h3>
-        <p class="sum">SmartStudy explains Grade 10–12 maths and science topics in each student's preferred style, answers follow-up questions, quizzes them, and remembers what they got wrong so the next lesson and practice set focus on it. It runs as one self-contained web page: on claude.ai, Claude powers the tutor chat, tailored lessons, fresh questions and marking; anywhere else it works in a clearly labelled demo mode from its built-in knowledge base.</p>
-        <div class="gal" data-gal>
-          <div class="track" tabindex="0" role="region" aria-label="SmartStudy screenshots">
-            <figure class="slide"><img src="shots/smartstudy-dashboard.webp" alt="SmartStudy dashboard greeting the student, with recommended next steps, strengths, focus areas and a 70% mastery ring" width="1200" height="755"><figcaption>Dashboard: what to study next, strengths and focus areas, and overall mastery.</figcaption></figure>
-            <figure class="slide"><img src="shots/smartstudy-tutor.webp" alt="Tutor workspace with an Electric Circuits lesson on the left and the Ask your tutor chat on the right" width="1200" height="755" loading="lazy"><figcaption>Tutor workspace: a structured lesson tailored to the student's profile, with follow-up chat beside it.</figcaption></figure>
-            <figure class="slide"><img src="shots/smartstudy-flash.webp" alt="A flipped flashcard about current, with Still learning and Got it buttons" width="1200" height="755" loading="lazy"><figcaption>Flashcards: flip cards marked “Got it” or “Still learning”.</figcaption></figure>
-            <figure class="slide"><img src="shots/smartstudy-hints.webp" alt="A practice question about ammeters with two hints revealed below the answer options" width="1200" height="755" loading="lazy"><figcaption>Practice: a two-step hint ladder that never gives the answer away.</figcaption></figure>
-            <figure class="slide"><img src="shots/smartstudy-a11y.webp" alt="Reading and accessibility panel with text size, font, background tint and support options" width="1200" height="755" loading="lazy"><figcaption>Reading and accessibility: text size, fonts, tints, spacing and one-step-at-a-time lessons.</figcaption></figure>
-            <figure class="slide"><img src="shots/smartstudy-results.webp" alt="Results screen showing 3 of 5 correct, where the student struggled and recommended review" width="1200" height="755" loading="lazy"><figcaption>Results: where the student struggled, saved to their profile for the next lesson.</figcaption></figure>
-          </div>
+    <article class="case" id="dealer-health" aria-labelledby="c1-h">
+      <div class="media">
+        <div class="diagram" role="img" aria-label="Illustrative diagram: purchasing behaviour, inventory turnover, retail sales and financial performance feed four methods (EOQ models, regression, RFM segmentation and time-series forecasting), which combine into one Dealer Health Score for each of more than 100 dealers.">
+          <div class="d-row"><p class="d-label">Data from four areas</p><div class="d-chips"><span>Purchasing behaviour</span><span>Inventory turnover</span><span>Retail sales</span><span>Financial performance</span></div></div>
+          <div class="d-down" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg></div>
+          <div class="d-row"><p class="d-label">Combined with</p><div class="d-chips m"><span>Custom EOQ models</span><span>Regression analysis</span><span>RFM segmentation</span><span>Time-series forecasting</span></div></div>
+          <div class="d-down" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v15M6 13l6 6 6-6"/></svg></div>
+          <div class="d-out"><b>Dealer Health Score</b><span>One easy-to-read score for each of 100+ dealers</span></div>
         </div>
-        <p class="note" style="margin-top:-12px">Screens show the built-in sample student, Maya, in demo mode.</p>
-        <div class="facts">
-          <div><h4>Who it's for</h4><p>Grade 10–12 students in Mathematics, Physics, Chemistry, Biology and Computer Science, including students with learning disabilities.</p></div>
-          <div><h4>My role</h4><p>I built the original prototype and the accessibility supports. Collaborator Emmanuel Musa added My Materials, which turns a student's own notes into flashcards and tests.</p></div>
-          <div><h4>Built with</h4><p>Vanilla JavaScript, HTML and CSS, a Node build script, the Web Speech API, Claude on claude.ai, and Playwright end-to-end tests.</p></div>
+        <p class="cap illus">Illustrative diagram of the approach. Company data and screens aren't shown.</p>
+      </div>
+      <div class="body">
+        <p class="ctx">Hitachi Construction Machinery Americas, 2024 to 2026</p>
+        <h3 id="c1-h">Dealer intelligence and health scoring</h3>
+        <p class="lead">A single score that shows decision-makers how each of more than 100 dealers is doing, built from purchasing, inventory, sales and financial data.</p>
+        <div class="impact"><div><b>12%</b><span>lift in channel ROI</span></div><div><b>75%</b><span>less manual reporting</span></div></div>
+        <p class="tech"><b>Built with</b> Python, SQL, Azure Synapse, EOQ modelling, regression, RFM segmentation, time-series forecasting</p>
+      </div>
+      <details class="more">
+        <summary><span><span class="o">Read the case study</span><span class="c">Close the case study</span></span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="parts">
+          <section><h4>The problem</h4><p>Information about each dealer's health sat in separate places: purchasing, inventory turnover, retail sales and financial statements. Decision-makers needed one clear way to compare more than 100 dealers.</p></section>
+          <section><h4>What I built</h4><p>A unified Dealer Health Score covering every dealer, fed by automated Python and SQL pipelines in Azure Synapse that ingest daily sales, inventory and P&amp;L data.</p></section>
+          <section><h4>My technical approach</h4><ul><li>Custom Economic Order Quantity (EOQ) models for purchasing and inventory.</li><li>Regression analysis and RFM segmentation.</li><li>Time-series forecasting.</li><li>All four combined across purchasing, inventory turnover, retail sales and financial performance into one score.</li></ul></section>
+          <section><h4>My contributions</h4><ul><li>Designed and implemented the score.</li><li>Worked with cross-functional teams to define the key health drivers and agree on data sources.</li><li>Translated complex analytics into a single metric that decision-makers could read at a glance.</li><li>Engineered and automated the data pipelines behind it.</li></ul></section>
+          <section><h4>Outcome</h4><p>A 12% lift in channel ROI. The automated pipelines cut manual reporting time by 75% and gave real-time insight into dealer performance.</p></section>
+          <section><h4>Technologies</h4><p>Python, SQL, Azure Synapse, EOQ modelling, regression analysis, RFM segmentation, time-series forecasting.</p></section>
         </div>
-        <ul class="feat">
-          <li><b>Adapts to the learner.</b> Onboarding captures grade, subjects, explanation style, tutor personality and pace, and every lesson is shaped by it.</li>
-          <li><b>Remembers mistakes.</b> A learning record of strengths, weak concepts and mastery per topic puts weak concepts first in the next lesson and practice set.</li>
-          <li><b>Practice that checks itself.</b> Five mixed questions from warm-up to challenge, marked for multiple choice, numeric tolerance and short-answer keywords.</li>
-          <li><b>Content you can trust.</b> A knowledge base of 16 topics and 96 tagged questions; the build fails if a question doesn't match its lesson or a model answer fails the checker.</li>
-          <li><b>Built-in accessibility.</b> Read-aloud and voice input, text size, spacing, fonts, tints, a reading ruler, focus mode, simpler wording and a two-step hint ladder.</li>
-          <li><b>Fair and private by design.</b> Hints never lower a score, no disability information is collected, and a hint that gives away its answer fails the build.</li>
-        </ul>
-        <div class="links-row"><a class="btn" href="https://bensylent.github.io/smartstudy/">Try the live demo</a><a class="btn ghost" href="https://github.com/Bensylent/smartstudy">View code on GitHub</a></div>
-      </article>
+      </details>
+    </article>
 
-      <article class="p" id="los">
-        <div class="meta"><span class="when">Dec 2026</span><span class="tag">Python</span><span class="tag">CatBoost</span><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">Plotly Dash</span></div>
-        <h3>LOS Intelligence: predicting how long hospital patients will stay</h3>
-        <p class="sum">Two gradient-boosted models trained on 100,000 admissions, wrapped in a seven-page Plotly Dash app. A CatBoost regressor predicts each patient's length of stay, and a LightGBM classifier flags patients likely to stay six days or more, so discharge planning and bed management can start at admission.</p>
+    <article class="case flip" id="pricing" aria-labelledby="c2-h">
+      <div class="media">
+        <div class="diagram" role="img" aria-label="Illustrative diagram. Competitor pricing: web sources, then LLM extraction, then structured price data. Pricing application: Azure Synapse and Dataverse, then a Power Apps interface with embedded Power BI, then Power Automate pricing pages for 300+ products, then DocuSign approvals."><div class="lanes">
+          <div class="d-row"><p class="d-label">Competitor pricing</p><ul class="chain"><li><span>Competitor sources</span></li><li><span class="m">LLM scraping and processing</span></li><li><span class="o">Structured price data</span></li></ul></div>
+          <div class="d-row"><p class="d-label">Pricing automation application</p><ul class="chain"><li><span>Azure Synapse and Dataverse</span></li><li><span class="m">Power Apps with embedded Power BI</span></li><li><span class="m">Power Automate pricing pages</span></li><li><span class="o">DocuSign approvals</span></li></ul></div>
+        </div></div>
+        <p class="cap illus">Illustrative diagram of the two systems. Company data and screens aren't shown.</p>
+      </div>
+      <div class="body">
+        <p class="ctx">Hitachi Construction Machinery Americas, 2024 to 2026</p>
+        <h3 id="c2-h">Pricing intelligence and automation</h3>
+        <p class="lead">An LLM-powered tool for competitor pricing, and an enterprise pricing application that handles data, documents and approvals in one place.</p>
+        <div class="impact"><div><b>8+ weeks</b><span>of manual work removed</span></div><div><b>50+</b><span>users of the app</span></div><div><b>$3M+</b><span>in prices corrected</span></div></div>
+        <p class="tech"><b>Built with</b> LLMs, Azure Synapse, SQL, Dataverse, Power Apps, Power Automate, Power BI, DocuSign, Dynamics 365</p>
+      </div>
+      <details class="more">
+        <summary><span><span class="o">Read the case study</span><span class="c">Close the case study</span></span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="parts">
+          <section><h4>The problem</h4><p>Collecting and processing competitor pricing was slow, manual work. Keeping product pricing accurate meant moving data between Azure Synapse, Dataverse and Dynamics 365, producing pricing documents for hundreds of products, and getting them approved.</p></section>
+          <section><h4>What I built</h4><ul><li>A generative AI tool that uses an LLM to scrape and process competitor pricing data.</li><li>A Pricing Automation Application with a custom Power Apps interface for navigating and validating pricing data.</li></ul></section>
+          <section><h4>My technical approach</h4><ul><li>SQL-based extraction from Azure Synapse and Dataverse behind the Power Apps interface.</li><li>Power Automate fills Word templates for 300+ products, converts them to PDF and emails stakeholders.</li><li>Power Automate and DocuSign handle sign-up, electronic signatures and multi-level approval chains.</li><li>Power BI dashboards embedded in the app, using Dataverse for real-time pricing data and performance metrics.</li></ul></section>
+          <section><h4>My contributions</h4><ul><li>Built the LLM-powered competitor pricing tool.</li><li>Developed the application: data extraction, interface, document automation, approval workflows and embedded dashboards.</li><li>Validated product pricing data in Dynamics 365 Finance &amp; Operations using Azure Synapse.</li></ul></section>
+          <section><h4>Outcome</h4><p>More than 8 weeks of manual competitor-pricing work removed. The application supports 50+ users and cut operational time by 5 hours. Validating pricing data led to corrected prices worth more than $3 million.</p></section>
+          <section><h4>Technologies</h4><p>Generative AI and LLMs, SQL, Azure Synapse, Dataverse, Power Apps, Power Automate, Power BI, DocuSign, Dynamics 365 Finance &amp; Operations.</p></section>
+        </div>
+      </details>
+    </article>
+
+    <article class="case" id="forecasting" aria-labelledby="c3-h">
+      <div class="media">
+        <div class="diagram" role="img" aria-label="Illustrative diagram: departmental forecast files go into a central database through a Power Apps budget tracker; SARIMA and LSTM models compare forecasts with real-time spending to find variances; the result is budget trends across fiscal years and more accurate forecasts."><div class="lanes">
+          <div class="d-row"><p class="d-label">Budget tracker, built with Finance</p><ul class="chain"><li><span>Departmental forecast files</span></li><li><span class="m">Power Apps budget tracker</span></li><li><span>Central database</span></li></ul></div>
+          <div class="d-row"><p class="d-label">Forecasting models</p><ul class="chain"><li><span>Real-time spending</span></li><li><span class="m">SARIMA and LSTM models</span></li><li><span class="m">Forecast vs actual variances</span></li></ul></div>
+          </div><div class="d-out"><b>Better budget forecasts</b><span>and trends across fiscal years</span></div>
+        </div>
+        <p class="cap illus">Illustrative diagram of the approach. Company data and screens aren't shown.</p>
+      </div>
+      <div class="body">
+        <p class="ctx">Hitachi Construction Machinery Americas, with the Finance team</p>
+        <h3 id="c3-h">Predictive analytics and financial forecasting</h3>
+        <p class="lead">Statistical and deep learning models that compare budget forecasts with real-time spending, plus a central budget tracker that turns scattered forecast files into one view.</p>
+        <div class="impact"><div><b class="word">More accurate budget forecasts</b><span>to support financial planning</span></div></div>
+        <p class="tech"><b>Built with</b> SARIMA, LSTM, variance analysis, Power Apps, central database</p>
+      </div>
+      <details class="more">
+        <summary><span><span class="o">Read the case study</span><span class="c">Close the case study</span></span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="parts">
+          <section><h4>The problem</h4><p>Departmental forecasts lived in separate files, which made it hard to see budget trends across fiscal years or compare forecasts with what was actually being spent.</p></section>
+          <section><h4>What I built</h4><ul><li>Analytical models that compare financial forecasts with real-time spending data and identify variances.</li><li>A Microsoft Power Apps budget tracker that consolidates departmental forecast files into a central database and visualizes budget trends across fiscal years.</li></ul></section>
+          <section><h4>My technical approach</h4><p>SARIMA statistical models and LSTM neural networks to improve budget forecast accuracy, with variance analysis between forecasts and actual spending, connected to a central database behind the Power Apps tracker.</p></section>
+          <section><h4>My contributions</h4><ul><li>Developed the forecasting and variance models.</li><li>Collaborated with the Finance team to design and build the budget tracker.</li></ul></section>
+          <section><h4>Outcome</h4><p>More accurate budget forecasts to support financial planning, and one place to see budget trends across fiscal years instead of separate files.</p></section>
+          <section><h4>Technologies</h4><p>SARIMA, LSTM, variance analysis, Microsoft Power Apps, central database.</p></section>
+        </div>
+      </details>
+    </article>
+
+    <article class="case flip" id="los" aria-labelledby="c4-h">
+      <div class="media">
         <div class="gal" data-gal>
           <div class="track" tabindex="0" role="region" aria-label="LOS Intelligence screenshots">
-            <figure class="slide"><img src="shots/los-live.webp" alt="Live Admissions page with an incoming patient feed, risk scores, status badges and discharge-planning alerts" width="1200" height="750"><figcaption>Live Admissions: each arriving patient is scored by both models, with discharge-planning alerts and their top reasons.</figcaption></figure>
-            <figure class="slide"><img src="shots/los-calculator.webp" alt="Patient Risk Calculator with inputs on the left and a SHAP waterfall chart explaining the prediction" width="1200" height="750" loading="lazy"><figcaption>Risk Calculator: enter a patient and a SHAP waterfall explains the predicted stay.</figcaption></figure>
-            <figure class="slide"><img src="shots/los-performance.webp" alt="Model Performance page with error metrics, predicted against actual stay, and an error histogram" width="1200" height="750" loading="lazy"><figcaption>Model Performance: accuracy, predicted against actual stay, and error analysis on 15,000 held-out patients.</figcaption></figure>
-            <figure class="slide"><img src="shots/los-overview.webp" alt="Command Center with admissions KPIs, daily bed census by facility and average stay by facility" width="1200" height="750" loading="lazy"><figcaption>Command Center: admissions, bed census and stays across five facilities.</figcaption></figure>
+            <figure class="slide"><img src="shots/los-live.webp" srcset="shots/los-live-640.webp 640w, shots/los-live.webp 1200w" sizes="(min-width: 1200px) 580px, (min-width: 960px) 48vw, 92vw" alt="Live Admissions page with an incoming patient feed, risk scores, status badges and discharge-planning alerts" width="1200" height="750" loading="lazy"><figcaption>Live Admissions: each arriving patient is scored by both models, with discharge-planning alerts and their top reasons.</figcaption></figure>
+            <figure class="slide"><img src="shots/los-calculator.webp" srcset="shots/los-calculator-640.webp 640w, shots/los-calculator.webp 1200w" sizes="(min-width: 1200px) 580px, (min-width: 960px) 48vw, 92vw" alt="Patient Risk Calculator with inputs on the left and a SHAP waterfall chart explaining the prediction" width="1200" height="750" loading="lazy"><figcaption>Risk Calculator: enter a patient and a SHAP waterfall explains the predicted stay.</figcaption></figure>
+            <figure class="slide"><img src="shots/los-performance.webp" srcset="shots/los-performance-640.webp 640w, shots/los-performance.webp 1200w" sizes="(min-width: 1200px) 580px, (min-width: 960px) 48vw, 92vw" alt="Model Performance page with error metrics, predicted against actual stay, and an error histogram" width="1200" height="750" loading="lazy"><figcaption>Model Performance: accuracy and error analysis on 15,000 held-out synthetic patients.</figcaption></figure>
+            <figure class="slide"><img src="shots/los-overview.webp" srcset="shots/los-overview-640.webp 640w, shots/los-overview.webp 1200w" sizes="(min-width: 1200px) 580px, (min-width: 960px) 48vw, 92vw" alt="Command Center with admissions KPIs, daily bed census by facility and average stay by facility" width="1200" height="750" loading="lazy"><figcaption>Command Center: admissions, bed census and stays across five facilities.</figcaption></figure>
           </div>
         </div>
-        <div class="facts">
-          <div><h4>Results on held-out patients</h4><p><b style="color:var(--ink)">0.29 days</b> mean absolute error and R² of 0.973 for stay length; <b style="color:var(--ink)">99.2%</b> of overstays caught with <b style="color:var(--ink)">89.6%</b> of flags correct.</p></div>
-          <div><h4>My role</h4><p>I built the training pipeline, the seven-page Dash app and the JSON prediction API.</p></div>
-          <div><h4>Built with</h4><p>Python, pandas, scikit-learn, CatBoost, LightGBM, built-in TreeSHAP, Plotly Dash and Flask.</p></div>
+      </div>
+      <div class="body">
+        <p class="ctx">Personal project, December 2026</p>
+        <h3 id="c4-h">LOS Intelligence: predicting hospital length of stay</h3>
+        <p class="lead">Predicts how long each patient will stay and flags likely long stays at admission, explains every prediction, and monitors the models as new patients arrive.</p>
+        <div class="impact"><div><b>0.29 days</b><span>mean absolute error</span></div><div><b>99.2%</b><span>of long stays caught</span></div></div>
+        <p class="flag">Experimental results on synthetic data, not real-world clinical performance</p>
+        <p class="tech"><b>Built with</b> Python, CatBoost, LightGBM, SHAP, Plotly Dash, Flask</p>
+        <div class="links"><a class="btn btn-ghost" href="https://github.com/Bensylent/LOS-Intelligence-Dashboard">View code on GitHub</a></div>
+      </div>
+      <details class="more">
+        <summary><span><span class="o">Read the case study</span><span class="c">Close the case study</span></span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="parts">
+          <section><h4>The problem</h4><p>Bed management and discharge planning work better when a hospital knows early which patients are likely to stay a long time.</p></section>
+          <section><h4>What I built</h4><p>Two gradient-boosted models wrapped in a seven-page Plotly Dash app: a live admissions feed, a risk calculator with explanations, batch scoring of up to 50,000 rows, model performance and fairness pages, a business-value model, and a JSON prediction API.</p></section>
+          <section><h4>My technical approach</h4><ul><li>A CatBoost regressor for length of stay, chosen after comparing five tuned models on the same 70/15/15 split (0.28 days error, against 0.88 for linear regression).</li><li>A LightGBM classifier for stays of six days or more, with the cut-off tuned for the best F2 score at a precision of at least 0.65.</li><li>TreeSHAP explanations for every prediction.</li><li>Results checked with 5-fold cross-validation and a time-based holdout; PSI drift alarms on the live feed.</li></ul></section>
+          <section><h4>My contributions</h4><p>I built the training pipeline, the seven-page Dash app and the JSON prediction API.</p></section>
+          <section><h4>Outcome</h4><p>On 15,000 held-out synthetic patients: 0.29 days mean absolute error and R² of 0.973; 99.2% of long stays caught, with 89.6% of flags correct. Readmission history carries most of the signal: without it, PR-AUC for long stays falls from 0.99 to 0.57. The model was trained and tested on Microsoft's synthetic hospital dataset, so these are experimental results, not real-world clinical performance.</p></section>
+          <section><h4>Technologies</h4><p>Python, pandas, scikit-learn, CatBoost, LightGBM, TreeSHAP, Plotly Dash, Flask.</p></section>
         </div>
-        <ul class="feat">
-          <li><b>Model choice backed by data.</b> CatBoost had the lowest error of five tuned models (0.28 days, against 0.88 for linear regression).</li>
-          <li><b>Signal checked, not assumed.</b> Readmission history carries most of the signal: without it, overstay PR-AUC falls from 0.99 to 0.57. Confirmed with 5-fold CV and a time-based holdout.</li>
-          <li><b>Monitoring built in.</b> The live feed tracks running accuracy as patients are discharged and raises PSI drift alarms.</li>
-          <li><b>Fairness and value.</b> Error broken down by facility, gender and readmissions, plus a business-value model with every cost assumption on a slider.</li>
-          <li><b>Ready to integrate.</b> Batch scoring of up to 50,000 rows and a JSON API an admissions system could call.</li>
-        </ul>
-        <p class="note">Trained on Microsoft's synthetic hospital dataset, so real-world accuracy would be lower.</p>
-        <div class="links-row"><a class="btn ghost" href="https://github.com/Bensylent/LOS-Intelligence-Dashboard">View code on GitHub</a></div>
-      </article>
+      </details>
+    </article>
 
-      <article class="p" id="assistant">
-        <div class="meta"><span class="when">Dec 2026</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Ollama</span><span class="tag">Qwen2.5</span><span class="tag">SQLite</span></div>
-        <h3>AI Project Assistant: ask a sprint board questions in plain English</h3>
-        <p class="sum">Upload a CSV of tasks to get a project dashboard, ask questions like “what is Faiaz doing next week?”, and send each person a daily reminder email. The chat runs Qwen2.5-1.5B-Instruct on the user's own laptop through Ollama, so it needs no API key and task data stays on the machine.</p>
-        <figure class="shot"><img src="shots/project-assistant.webp" alt="Project Assistant dashboard with sprint progress, overdue and blocked counts, task lists, and a chat panel answering a question about a team member" width="1200" height="806" loading="lazy"><figcaption>Dashboard and chat: the assistant shows how it read the question (person, projects, dates, statuses) above every answer.</figcaption></figure>
-        <div class="facts">
-          <div><h4>How it avoids wrong answers</h4><p>The model turns the question into a structured request; Python checks names and dates, fetches the tasks and does all the counting; the model then writes the answer from that data only.</p></div>
-          <div><h4>My role</h4><p>Group project for MAI 104, Artificial Intelligence Project Management. I built the app; the group reviewed and tested it.</p></div>
-          <div><h4>Built with</h4><p>Python, FastAPI, SQLite, pandas, Ollama with a 4-bit Qwen2.5 model, Hugging Face transformers, and a single-file frontend.</p></div>
-        </div>
-        <ul class="feat">
-          <li><b>Reliable small-model answers.</b> Replies are forced into a fixed JSON format, names are fuzzy-matched so typos and nicknames work, and dates are labelled in Python.</li>
-          <li><b>Works with real exports.</b> CSV import recognizes common columns such as Summary, Status, Assignee, Sprint, Due Date and Story Points, across several projects.</li>
-          <li><b>Dashboard at a glance.</b> Progress, overdue, blocked and upcoming tasks, sprint progress and team workload.</li>
-          <li><b>Daily reminders.</b> One email per person covering every project, with the manager getting sprints that end within three days.</li>
-        </ul>
-        <div class="links-row"><a class="btn ghost" href="https://github.com/Bensylent/ai-project-assistant">View code on GitHub</a></div>
-      </article>
+    <div class="other">
+      <h3>More projects</h3>
+      <p>Two recent builds: an AI tutor with a public demo, and a sprint assistant that runs a small language model on a laptop.</p>
+      <div class="pgrid">
 
+        <article class="pcard" id="smartstudy" aria-labelledby="p1-h">
+          <div class="gal" data-gal>
+            <div class="track" tabindex="0" role="region" aria-label="SmartStudy screenshots">
+              <figure class="slide"><img src="shots/smartstudy-dashboard.webp" srcset="shots/smartstudy-dashboard-640.webp 640w, shots/smartstudy-dashboard.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="SmartStudy dashboard greeting the student, with recommended next steps, strengths, focus areas and a mastery ring" width="1200" height="755" loading="lazy"><figcaption>Dashboard: what to study next, strengths, focus areas and overall mastery.</figcaption></figure>
+              <figure class="slide"><img src="shots/smartstudy-tutor.webp" srcset="shots/smartstudy-tutor-640.webp 640w, shots/smartstudy-tutor.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="Tutor workspace with an Electric Circuits lesson on the left and the tutor chat on the right" width="1200" height="755" loading="lazy"><figcaption>Tutor workspace: a lesson shaped by the student's profile, with follow-up chat beside it.</figcaption></figure>
+              <figure class="slide"><img src="shots/smartstudy-flash.webp" srcset="shots/smartstudy-flash-640.webp 640w, shots/smartstudy-flash.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="A flipped flashcard about current, with Still learning and Got it buttons" width="1200" height="755" loading="lazy"><figcaption>Flashcards marked “Got it” or “Still learning”.</figcaption></figure>
+              <figure class="slide"><img src="shots/smartstudy-hints.webp" srcset="shots/smartstudy-hints-640.webp 640w, shots/smartstudy-hints.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="A practice question about ammeters with two hints revealed below the answer options" width="1200" height="755" loading="lazy"><figcaption>Practice with a two-step hint ladder that never gives the answer away.</figcaption></figure>
+              <figure class="slide"><img src="shots/smartstudy-a11y.webp" srcset="shots/smartstudy-a11y-640.webp 640w, shots/smartstudy-a11y.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="Reading and accessibility panel with text size, font, background tint and support options" width="1200" height="755" loading="lazy"><figcaption>Reading and accessibility settings: text size, fonts, tints and spacing.</figcaption></figure>
+              <figure class="slide"><img src="shots/smartstudy-results.webp" srcset="shots/smartstudy-results-640.webp 640w, shots/smartstudy-results.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="Results screen showing 3 of 5 correct, where the student struggled and recommended review" width="1200" height="755" loading="lazy"><figcaption>Results saved to the student's profile to shape the next lesson.</figcaption></figure>
+            </div>
+          </div>
+          <p class="cap">Screens show the built-in sample student, Maya, in demo mode.</p>
+          <p class="ctx">Personal project with a collaborator, November to December 2026</p>
+          <h4 id="p1-h">SmartStudy: a personal AI tutor for high school STEM</h4>
+          <p class="lead">Explains Grade 10–12 maths and science in each student's preferred style, quizzes them, and remembers what they got wrong so the next lesson focuses on it.</p>
+          <p class="tech"><b>Built with</b> JavaScript, Node.js, Claude, Web Speech API, Playwright</p>
+          <div class="links"><a class="btn btn-primary" href="https://bensylent.github.io/smartstudy/">Try the live demo</a><a class="btn btn-ghost" href="https://github.com/Bensylent/smartstudy">View code</a></div>
+          <details class="more">
+            <summary><span><span class="o">Read the case study</span><span class="c">Close the case study</span></span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="parts">
+              <section><h5>The problem</h5><p>Grade 10–12 students, including students with learning disabilities, need maths and science explained in a way that suits them, and practice that focuses on what they got wrong.</p></section>
+              <section><h5>What I built</h5><p>A personal AI tutor in one self-contained web page: onboarding, lessons with tutor chat, flashcards, adaptive practice, progress tracking and a knowledge base of 16 topics and 96 tagged questions. On claude.ai, Claude powers the chat, tailored lessons, fresh questions and marking; elsewhere it runs in a labelled demo mode.</p></section>
+              <section><h5>My technical approach</h5><ul><li>A learning record of strengths, weak concepts and mastery per topic decides what comes next.</li><li>Answers are checked for multiple choice, numeric tolerance and short-answer keywords.</li><li>A Node build script validates content and fails if a hint gives away its answer.</li><li>Playwright tests cover the student journey and accessibility.</li></ul></section>
+              <section><h5>My contributions</h5><p>I built the original prototype and the accessibility supports: read-aloud, voice input, reading comfort controls, focus mode, simpler wording and the hint ladder. Collaborator Emmanuel Musa added My Materials, which turns a student's own notes into flashcards and tests.</p></section>
+              <section><h5>Outcome</h5><p>A working prototype with a public live demo. Hints never lower a score, and no disability information is collected.</p></section>
+              <section><h5>Technologies</h5><p>JavaScript, HTML, CSS, Node.js, Web Speech API, Claude, Playwright.</p></section>
+            </div>
+          </details>
+        </article>
+
+        <article class="pcard" id="assistant" aria-labelledby="p2-h">
+          <figure class="shot"><img src="shots/project-assistant.webp" srcset="shots/project-assistant-640.webp 640w, shots/project-assistant.webp 1200w" sizes="(min-width: 1200px) 560px, (min-width: 1000px) 46vw, 92vw" alt="Project Assistant dashboard with sprint progress, overdue and blocked counts, task lists, and a chat panel answering a question about a team member" width="1200" height="806" loading="lazy"></figure>
+          <p class="cap">The assistant shows how it read each question (person, projects, dates, statuses) above its answer.</p>
+          <p class="ctx">Group project for MAI 104, December 2026</p>
+          <h4 id="p2-h">AI Project Assistant: ask a sprint board questions in plain English</h4>
+          <p class="lead">Upload a sprint's tasks as a CSV, get a dashboard, and ask questions answered by a small language model running on your own laptop.</p>
+          <p class="tech"><b>Built with</b> Python, FastAPI, SQLite, Ollama, Qwen2.5</p>
+          <div class="links"><a class="btn btn-ghost" href="https://github.com/Bensylent/ai-project-assistant">View code</a></div>
+          <details class="more">
+            <summary><span><span class="o">Read the case study</span><span class="c">Close the case study</span></span><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="parts">
+              <section><h5>The problem</h5><p>Answering simple sprint questions, like who is overdue or what is due next week, means digging through task lists.</p></section>
+              <section><h5>What I built</h5><p>A FastAPI and SQLite web app with a project dashboard, a chat assistant and daily reminder emails. The chat runs Qwen2.5-1.5B-Instruct locally through Ollama, so it needs no API key and task data stays on the machine.</p></section>
+              <section><h5>My technical approach</h5><ul><li>The model turns each question into a structured request in a fixed JSON format.</li><li>Python fuzzy-matches names and validates dates.</li><li>Python fetches the tasks and does all the counting.</li><li>The model writes the answer from that data only.</li></ul></section>
+              <section><h5>My contributions</h5><p>I built the app; the group reviewed and tested it.</p></section>
+              <section><h5>Outcome</h5><p>Answers grounded in the task data, because the model never does the counting or date math itself. CSV import recognizes common columns such as Summary, Status, Assignee, Sprint and Due Date.</p></section>
+              <section><h5>Technologies</h5><p>Python, FastAPI, SQLite, pandas, Ollama, Qwen2.5, Hugging Face transformers.</p></section>
+            </div>
+          </details>
+        </article>
+
+      </div>
     </div>
   </div>
 </section>
 
-<style>
-.xp-band{background:var(--deep)}
-.job{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 40px;padding-block:28px;border-top:1px solid var(--line)}
-.job:first-child{border-top:0;padding-top:0}
-@media(min-width:760px){.job{grid-template-columns:170px minmax(0,1fr)}}
-.job .d{color:var(--sky);font-size:15px;font-weight:600;line-height:1.4;padding-top:4px}
-.job h3{font-size:22px;font-weight:500;line-height:1.25}
-.job .r{color:var(--mute);font-size:16px;margin-top:2px}
-.job ul{margin:14px 0 0;padding-left:20px;display:grid;gap:8px;max-width:50em}
-.job li{color:var(--mute);font-size:16px}
-.job li::marker{color:var(--sky)}
-.job strong{color:var(--pink);font-weight:600}
-.job .sub{margin-top:20px;font-weight:600;font-size:16px;color:var(--ink)}
-</style>
-<section class="band xp-band" id="experience" aria-labelledby="xp-h">
-  <div class="wrap axis">
-    <h2 id="xp-h">Experience</h2>
+<section class="sec xp" id="experience" aria-labelledby="xp-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="xp-h">Experience</h2>
+      <p>Six years across business intelligence, data science consulting, research and enterprise pricing analytics, moving from dashboards and reporting to models and applications used across a business.</p>
+    </div>
+    <ol class="tl">
+      <li class="job now">
+        <p class="when">Nov 2023 to Jun 2026</p>
+        <div>
+          <h3 class="org">Hitachi Construction Machinery Americas</h3>
+          <p class="where">Georgia, USA</p>
+          <div class="role">
+            <h4>Pricing and Data Analyst, Business Development</h4>
+            <p class="rd">Apr 2024 to Jun 2026</p>
+            <ul>
+              <li>Designed a Dealer Health Score for 100+ dealers with cross-functional teams, driving a <strong>12% lift in channel ROI</strong>. <a href="#dealer-health">Case study</a></li>
+              <li>Automated Python and SQL pipelines in Azure Synapse for daily sales, inventory and P&amp;L data, cutting manual reporting time by <strong>75%</strong>.</li>
+              <li>Built an LLM-powered competitor pricing tool that removed <strong>more than 8 weeks</strong> of manual work. <a href="#pricing">Case study</a></li>
+              <li>Developed a pricing automation application used by <strong>50+ people</strong>, generating pricing pages for 300+ products with DocuSign approval workflows.</li>
+              <li>Validated pricing data in Dynamics 365 and corrected prices worth <strong>more than $3 million</strong>.</li>
+              <li>Improved budget forecast accuracy with SARIMA and LSTM models, and built a Power Apps budget tracker with Finance. <a href="#forecasting">Case study</a></li>
+              <li>Automated the monthly flash report in Python, cutting reporting turnaround by <strong>3 days</strong>.</li>
+            </ul>
+          </div>
+          <div class="role">
+            <h4>Pricing Data Analyst, Product Management</h4>
+            <p class="rd">Nov 2023 to Mar 2024</p>
+            <ul>
+              <li>Extracted cost data from <strong>10,000+ scanned invoices</strong> with OCR and spaCy and loaded it into Azure Synapse.</li>
+              <li>Automated an ETL pipeline for monthly Uniform Commercial Code filings and built a Power BI margin dashboard across product lines.</li>
+            </ul>
+          </div>
+          <p class="step">Moved from Product Management to Business Development in April 2024</p>
+        </div>
+      </li>
+      <li class="job">
+        <p class="when">May 2023 to Nov 2023</p>
+        <div>
+          <h3 class="org">Emory University</h3>
+          <p class="where">Georgia, USA</p>
+          <div class="role">
+            <h4>Data Science Research Assistant</h4>
+            <ul>
+              <li>Built a PyTorch and OpenCV feature extractor that measures blur, background noise and text density in images to predict image ratings.</li>
+              <li>Trained interpretable Random Forest and logistic regression models to explain what drives the ratings.</li>
+              <li>Set up labelling tasks on Amazon Mechanical Turk and an ETL pipeline that stores images in AWS S3.</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="job">
+        <p class="when">Jan 2023 to Apr 2023</p>
+        <div>
+          <h3 class="org">Royal Caribbean Group</h3>
+          <p class="where">Georgia, USA</p>
+          <div class="role">
+            <h4>Data Scientist Consultant</h4>
+            <ul>
+              <li>Led a four-person team building CatBoost and linear regression models that forecast hourly inbound call volume with <strong>over 80% accuracy</strong>.</li>
+              <li>Put the forecasts into the scheduling process, raising workforce utilization by <strong>13%</strong> and cutting both overtime and idle time.</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+      <li class="job">
+        <p class="when">Mar 2022 to Jun 2022</p>
+        <div>
+          <h3 class="org">Paynow</h3>
+          <p class="where">Harare, Zimbabwe</p>
+          <div class="role">
+            <h4>Business Intelligence Analyst</h4>
+            <ul>
+              <li>Deployed a production customer churn model with segmentation and an XGBoost classifier to trigger retention campaigns, driving a <strong>10% uplift in sales</strong>.</li>
+              <li>Built dashboards for <strong>250 users</strong> on MSSQL Server, FastAPI and Angular after auditing the data warehouse.</li>
+            </ul>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="about-h">About me</h2></div>
+    <div class="about-grid">
+      <div class="story">
+        <p>I've always enjoyed working where technology meets problem-solving.</p>
+        <p>Over the years, I've worked with business teams, researchers and technical collaborators to turn complex problems into practical solutions. Sometimes that means building a predictive model. Other times it's cleaning up a data pipeline, automating a manual process, or creating an application that makes information easier to use.</p>
+        <p>That experience taught me that good technology starts with understanding the problem. I like building things that are technically sound, but also useful, explainable and designed around the people who rely on them.</p>
+        <p>I studied Computer Science in Harare and started out in business intelligence at Paynow. An MSc in Business Analytics at Emory University led to consulting work with Royal Caribbean Group and a research role at Emory, then two and a half years at Hitachi Construction Machinery Americas building pricing, forecasting and dealer analytics. Today I'm in Toronto, studying AI Design and Development at Seneca College.</p>
+        <p>Right now I'm most interested in explainable prediction models, AI tutors that adapt to each learner, and assistants that run small language models on a laptop. I also founded Kairo, a data and automation practice that helps growing businesses clean up their data and automate repetitive work.</p>
+      </div>
+      <div class="aside">
+        <div>
+          <h3>Education</h3>
+          <ul class="edu">
+            <li><b>MSc, AI Design and Development</b><span>Seneca College, Toronto. Started September 2026</span></li>
+            <li><b>MSc, Business Analytics</b><span>Emory University, Goizueta Business School. May 2023</span></li>
+            <li><b>BSc, Computer Science</b><span>Harare Institute of Technology. August 2020</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Based in</h3>
+          <p>Toronto, Ontario</p>
+        </div>
+      </div>
+    </div>
+    <div class="skills">
+      <h3>What I work with</h3>
+      <div class="sk">
+        <div><h4>AI and machine learning</h4><p>Python, PyTorch, scikit-learn, CatBoost, LightGBM, LLMs, NLP, SHAP</p></div>
+        <div><h4>Data engineering</h4><p>SQL, Azure Synapse, ETL pipelines, data modelling, data automation</p></div>
+        <div><h4>Application development</h4><p>FastAPI, APIs, Python applications, Power Apps, Dataverse</p></div>
+        <div><h4>Business intelligence</h4><p>Power BI, data visualization, predictive analytics, forecasting</p></div>
+      </div>
+      <p class="also">Also used in my work: TensorFlow, XGBoost, OpenCV, spaCy, Spark, Snowflake, AWS, Google BigQuery, Tableau, Power Automate, Plotly Dash, R and Java.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
     <div>
-      <div class="job">
-        <p class="d">Nov 2023 to Jun 2026</p>
-        <div>
-          <h3>Hitachi Construction Machinery Americas</h3>
-          <p class="r">Pricing and Data Analyst, Business Development (Apr 2024 to Jun 2026). Georgia, USA</p>
-          <ul>
-            <li>Used generative AI to build an LLM tool that scrapes and processes competitor pricing data, saving <strong>more than 8 weeks</strong> of manual work.</li>
-            <li>Designed a Dealer Health Score for 100+ dealers that combines custom EOQ models, regression, RFM segmentation and time-series forecasting across purchasing, inventory, retail sales and financials, driving a <strong>12% lift in channel ROI</strong>.</li>
-            <li>Improved budget forecast accuracy with SARIMA and LSTM models that compare forecasts against real-time spending.</li>
-            <li>Engineered Python and SQL pipelines in Azure Synapse for daily sales, inventory and P&amp;L data, cutting manual reporting time by <strong>75%</strong>.</li>
-            <li>Validated product pricing in Dynamics 365 and corrected prices worth <strong>more than $3 million</strong>.</li>
-            <li>Built a pricing automation app on Azure Synapse, Dataverse and Power Apps for 50+ users, with Power Automate generating pricing pages for 300+ products and DocuSign approval chains.</li>
-          </ul>
-          <p class="sub">Pricing Data Analyst, Product Management (Nov 2023 to Mar 2024)</p>
-          <ul>
-            <li>Extracted cost data from <strong>10,000+ scanned invoices</strong> with OCR and spaCy and loaded it into Azure Synapse.</li>
-            <li>Automated an ETL pipeline for monthly Uniform Commercial Code filings and built a Power BI margin dashboard across product lines.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="job">
-        <p class="d">May 2023 to Nov 2023</p>
-        <div>
-          <h3>Emory University</h3>
-          <p class="r">Data Science Research Assistant. Georgia, USA</p>
-          <ul>
-            <li>Built a deep learning feature extractor with PyTorch and OpenCV that measures blur, background noise and text density in images.</li>
-            <li>Trained interpretable Random Forest and logistic regression models on those features to predict image ratings and explain what drives them.</li>
-            <li>Designed labelling tasks on Amazon Mechanical Turk and an ETL pipeline that stores unlabelled images in AWS S3.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="job">
-        <p class="d">Jan 2023 to Apr 2023</p>
-        <div>
-          <h3>Royal Caribbean Group</h3>
-          <p class="r">Data Scientist Consultant. Georgia, USA</p>
-          <ul>
-            <li>Led a team of four building CatBoost and linear regression models that forecast hourly inbound call volume with <strong>over 80% accuracy</strong>.</li>
-            <li>Put the forecasts into the scheduling process, raising workforce utilization by <strong>13%</strong> and cutting both overtime and idle time.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="job">
-        <p class="d">Mar 2022 to Jun 2022</p>
-        <div>
-          <h3>Paynow</h3>
-          <p class="r">Business Intelligence Analyst. Harare, Zimbabwe</p>
-          <ul>
-            <li>Deployed a production customer churn model using segmentation and an XGBoost classifier to trigger retention campaigns, driving a <strong>10% uplift in sales</strong>.</li>
-            <li>Built dashboards for 250 users on MSSQL Server, FastAPI and Angular after auditing the existing data warehouse.</li>
-          </ul>
-        </div>
+      <h2 id="ct-h">Let's build something useful.</h2>
+      <div class="msg">
+        <p>I'm always interested in connecting with people working on interesting problems in AI, machine learning and data.</p>
+        <p>Whether you're hiring, exploring a collaboration, or looking for someone who can turn a complex business problem into a practical technical solution, I'd love to hear from you.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<style>
-.kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px}
-.kit h3{font-size:18px;font-weight:600;margin-bottom:14px;color:var(--sky)}
-.kit ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.kit li{font-size:15px;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
-</style>
-<section class="band" id="skills" aria-labelledby="kit-h">
-  <div class="wrap axis">
-    <h2 id="kit-h">Skills</h2>
-    <div class="kit">
-      <div>
-        <h3>Machine learning and AI</h3>
-        <ul><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>CatBoost</li><li>LightGBM</li><li>XGBoost</li><li>SHAP</li><li>OpenCV</li><li>spaCy and OCR</li><li>NLP</li><li>Large language models</li><li>OpenAI</li><li>Hugging Face</li><li>Ollama</li><li>SARIMA and LSTM forecasting</li><li>Optimization</li></ul>
-      </div>
-      <div>
-        <h3>Data engineering</h3>
-        <ul><li>Python</li><li>SQL</li><li>R</li><li>Java</li><li>Spark</li><li>Kafka</li><li>Hive</li><li>Snowflake</li><li>Azure Synapse</li><li>Azure Databricks</li><li>AWS S3 and EMR</li><li>Google BigQuery</li><li>ETL pipelines</li><li>Data modeling</li></ul>
-      </div>
-      <div>
-        <h3>Apps, BI and automation</h3>
-        <ul><li>FastAPI</li><li>Plotly Dash</li><li>JavaScript</li><li>Playwright</li><li>APIs and integrations</li><li>Power BI</li><li>Tableau</li><li>Power Apps</li><li>Power Automate</li><li>Dataverse</li><li>Dynamics 365</li><li>Web accessibility</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-.edu-band{background:var(--deep)}
-.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:24px}
-.edu div{border-top:2px solid var(--sky);padding-top:16px}
-.edu .y{color:var(--sky);font-weight:600;font-size:15px}
-.edu h3{font-size:20px;font-weight:500;line-height:1.25;margin:6px 0 4px}
-.edu p{color:var(--mute);font-size:16px}
-</style>
-<section class="band edu-band" id="education" aria-labelledby="edu-h">
-  <div class="wrap axis">
-    <h2 id="edu-h">Education</h2>
-    <div class="edu">
-      <div><p class="y">Started Sep 2026</p><h3>MSc, AI Design and Development</h3><p>Seneca College, Data Science School. Toronto, Ontario</p></div>
-      <div><p class="y">May 2023</p><h3>MSc, Business Analytics</h3><p>Emory University, Goizueta Business School. Georgia, USA</p></div>
-      <div><p class="y">Aug 2020</p><h3>BSc, Computer Science</h3><p>Harare Institute of Technology, School of ICT. Harare, Zimbabwe</p></div>
-    </div>
-  </div>
-</section>
-
-<style>
-.contact{background:var(--pink);color:var(--sea)}
-.contact h2{color:var(--sea);font-size:clamp(38px,5vw,60px)}
-.contact .lead{font-size:19px;margin-top:14px;max-width:34em}
-.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:28px}
-.mail .addr{font-size:clamp(22px,2.6vw,30px);font-weight:500;color:var(--sea);overflow-wrap:anywhere}
-.contact .btn{background:var(--sea);color:#fff}
-.contact .btn:hover{background:#13355a}
-.contact .btn.ghost{background:transparent;color:var(--sea);border-color:rgba(10,37,64,.45)}
-.contact a:focus-visible,.contact button:focus-visible{outline-color:var(--sea)}
-.contact .more{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-#copied{font-size:15px;min-height:1.4em;margin-top:10px}
-.rv{position:fixed;inset:0;z-index:30;background:rgba(4,14,26,.86);overflow:auto;padding:max(16px,4vw) max(12px,4vw)}
-.rv[hidden]{display:none}
-.rv-box{max-width:860px;margin:0 auto;background:var(--deep);border:1px solid var(--line);border-radius:20px;padding:clamp(14px,2.4vw,24px)}
-.rv-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.rv-top h2{font-size:clamp(26px,3vw,34px)}
-.rv-note{color:var(--mute);font-size:15px;margin:10px 0 16px}
-.rv img{width:100%;border-radius:10px;background:#fff;margin-top:12px}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:40;background:#fff;color:var(--sea);font-weight:600;padding:12px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.35);font-size:15px;max-width:calc(100vw - 32px)}
-.toast[hidden]{display:none}
-footer{background:var(--deep);color:var(--mute);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-</style>
-<section class="band contact" id="contact" aria-labelledby="ct-h">
-  <div class="wrap axis">
-    <h2 id="ct-h">Get in touch</h2>
-    <div>
-      <p class="lead">Email is the quickest way to reach me. I'm happy to talk about machine learning and AI roles, data projects, or any of the work on this page.</p>
-      <div class="mail">
-        <a class="addr" href="mailto:chirobenson@gmail.com">chirobenson@gmail.com</a>
-        <button class="btn" id="copy" type="button">Copy email</button>
+    <div class="reach">
+      <p class="k">Email is the quickest way to reach me</p>
+      <a class="mail" href="mailto:chirobenson@gmail.com">chirobenson@gmail.com</a>
+      <div class="row">
+        <a class="btn btn-primary" href="mailto:chirobenson@gmail.com">Email me</a>
+        <button class="btn btn-ghost" id="copy" type="button">Copy email</button>
       </div>
       <p id="copied" role="status"></p>
-      <div class="more">
-        <a class="btn ghost" href="Benson-Chiro-Resume.pdf" download data-resume><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download My Resume</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/benson-chiro">LinkedIn</a>
-        <a class="btn ghost" href="https://github.com/Bensylent">GitHub</a>
+      <div class="alt">
+        <a href="https://www.linkedin.com/in/benson-chiro">LinkedIn</a>
+        <a href="https://github.com/Bensylent">GitHub</a>
+        <a href="Benson-Chiro-Resume.pdf" download data-resume>Resume (PDF)</a>
       </div>
     </div>
   </div>
 </section>
 
-<footer class="band" style="padding-block:24px">
-  <div class="wrap"><span>© 2026 Benson Chiro</span><span>Toronto, Ontario</span></div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Benson Chiro. Toronto, Ontario.</span><a href="#home">Back to top</a></div>
 </footer>
 
 <div class="rv" id="rv" hidden role="dialog" aria-modal="true" aria-labelledby="rv-h">
   <div class="rv-box">
-    <div class="rv-top"><h2 id="rv-h">My resume</h2><button class="btn ghost" id="rv-x" type="button">Close</button></div>
+    <div class="rv-top"><h2 id="rv-h">My resume</h2><button class="btn btn-ghost" id="rv-x" type="button">Close</button></div>
     <p class="rv-note">Downloading isn't available in this view, so here's my resume to read. For a PDF copy, email chirobenson@gmail.com.</p>
-    <img data-src="shots/resume-page-1.webp" alt="Resume of Benson Chiro, page 1 of 2" width="1100" height="1469">
-    <img data-src="shots/resume-page-2.webp" alt="Resume of Benson Chiro, page 2 of 2" width="1100" height="1469">
+    <img src="shots/resume-page-1.webp" loading="lazy" alt="Resume of Benson Chiro, page 1 of 2" width="1100" height="1469">
+    <img src="shots/resume-page-2.webp" loading="lazy" alt="Resume of Benson Chiro, page 2 of 2" width="1100" height="1469">
   </div>
 </div>
 <p class="toast" id="toast" role="status" hidden></p>
 
 <script>
 {
-  const b = document.getElementById('copy'), s = document.getElementById('copied');
-  b.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText('chirobenson@gmail.com'); s.textContent = 'Email copied.'; }
-    catch (e) { s.textContent = 'Copy didn’t work here. Select the address above instead.'; }
+  const $ = id => document.getElementById(id);
+
+  // Mobile menu
+  const menuBtn = $('menu-btn'), nav = $('site-nav');
+  const setMenu = open => { menuBtn.setAttribute('aria-expanded', String(open)); nav.classList.toggle('open', open); };
+  menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') { setMenu(false); menuBtn.focus(); } });
+
+  // Current section in the menu
+  const navLinks = [...nav.querySelectorAll('ul a')];
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const seen = new Map();
+    const spy = new IntersectionObserver(entries => {
+      for (const en of entries) seen.set(en.target.id, en.isIntersecting);
+      const cur = sections.find(s => seen.get(s.id));
+      for (const a of navLinks) {
+        if (cur && a.getAttribute('href') === '#' + cur.id) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      }
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(s => spy.observe(s));
+  }
+
+  // Copy email
+  const copyBtn = $('copy'), copied = $('copied');
+  copyBtn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('chirobenson@gmail.com'); copied.textContent = 'Email address copied.'; }
+    catch (e) { copied.textContent = 'Copy didn’t work here. Select the address above instead.'; }
   });
 
-
-  const PDF = 'Benson-Chiro-Resume.pdf', rv = document.getElementById('rv'), rvx = document.getElementById('rv-x'), toast = document.getElementById('toast');
+  // Resume: plain download on a normal website; inside the claude.ai viewer, save through it or show the resume
+  const PDF = 'Benson-Chiro-Resume.pdf', rv = $('rv'), rvx = $('rv-x'), toast = $('toast');
   let api = null, pdf = null, last = null, asked = false;
   const say = t => { toast.textContent = t; toast.hidden = false; clearTimeout(say.t); say.t = setTimeout(() => { toast.hidden = true; }, 3500); };
   const openRv = () => {
@@ -488,19 +770,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     });
   }
 
+  // Screenshot galleries
   for (const g of document.querySelectorAll('[data-gal]')) {
     const track = g.querySelector('.track');
     const slides = [...track.children];
     if (slides.length < 2) continue;
-    const nav = document.createElement('div');
-    nav.className = 'gal-nav';
-    nav.innerHTML = '<span class="count" aria-live="polite"></span><div><button type="button" data-d="-1" aria-label="Previous screenshot">Previous</button><button type="button" data-d="1" aria-label="Next screenshot">Next</button></div>';
-    g.appendChild(nav);
-    const count = nav.querySelector('.count'), prev = nav.querySelector('[data-d="-1"]'), next = nav.querySelector('[data-d="1"]');
-    const idx = () => Math.round(track.scrollLeft / (track.clientWidth + 16));
+    const bar = document.createElement('div');
+    bar.className = 'gal-nav';
+    bar.innerHTML = '<span class="count" aria-live="polite"></span><div><button type="button" data-d="-1" aria-label="Previous screenshot">Previous</button><button type="button" data-d="1" aria-label="Next screenshot">Next</button></div>';
+    g.appendChild(bar);
+    const count = bar.querySelector('.count'), prev = bar.querySelector('[data-d="-1"]'), next = bar.querySelector('[data-d="1"]');
+    const idx = () => Math.round(track.scrollLeft / (track.clientWidth + 12));
     const show = () => { const i = Math.min(slides.length - 1, Math.max(0, idx())); count.textContent = (i + 1) + ' of ' + slides.length; prev.disabled = i === 0; next.disabled = i === slides.length - 1; };
     const go = d => { const i = Math.min(slides.length - 1, Math.max(0, idx() + d)); track.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
-    nav.addEventListener('click', e => { const t = e.target.closest('button'); if (t) go(+t.dataset.d); });
+    bar.addEventListener('click', e => { const t = e.target.closest('button'); if (t) go(+t.dataset.d); });
     track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
     let raf = 0;
     track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(show); });
